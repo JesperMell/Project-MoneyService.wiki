@@ -7,6 +7,7 @@ This group is currently dedicated to work on mondays, tuesdays, wednesdays, thur
 - Are all sites in the same country?
 - What is a site, website or physical location?
 - Are we supposed to build two application (client and server)?
+- What should the report present? The format?
 
 ### Week 1:
 Complete requirement specifications and act as system architectures.
