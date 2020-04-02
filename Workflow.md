@@ -25,7 +25,7 @@ This group is currently dedicated to work on mondays, tuesdays, wednesdays, thur
 
 - How does the transaction work? Please provide some more details!
 
-  Answer: Don't speculate so much, I guess.
+  Answer: Don't speculate so much, the app does only reserve the transaction.
 
 ### Week 1:
 Complete requirement specifications and act as system architectures.
