@@ -8,6 +8,7 @@ This group is currently dedicated to work on mondays, tuesdays, wednesdays, thur
 - What is a site, website or physical location?
 - Are we supposed to build two application (client and server)?
 - What should the report present? The format?
+- How does the transaction work? Please provide some more details!
 
 ### Week 1:
 Complete requirement specifications and act as system architectures.
