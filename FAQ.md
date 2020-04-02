@@ -22,4 +22,4 @@ QA First Week:
 
 - How does the transaction work? Please provide some more details!
 
-    Answer: Don't speculate so much, the app does only reserve the transaction.
+    Answer: Don't speculate so much, the app does only reserve the transaction. The physical transaction shall thou only be at thou sites!
